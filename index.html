@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vidura hewaduwa - software engineering resume</title>
+    <style>
+        body {
+            font-family: 'segoe ui', tahoma, geneva, verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #4a69bd;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #2c3e50;
+            margin: 0;
+        }
+        .contact-info {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .section {
+            margin-bottom: 25px;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #4a69bd;
+            border-left: 4px solid #4a69bd;
+            padding-left: 10px;
+            margin-top: 0;
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        li {
+            margin-bottom: 8px;
+            padding-left: 15px;
+            position: relative;
+        }
+        li:before {
+            content: "•";
+            color: #4a69bd;
+            position: absolute;
+            left: 0;
+        }
+        .project-title {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .skills-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+        }
+        .skill-tag {
+            display: inline-block;
+            background: #e3f2fd;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin: 3px;
+        }
+        .education-item {
+            margin-bottom: 15px;
+        }
+        .education-title {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>vidura hewaduwa</h1>
+        <div class="contact-info">
+            <span>vidurahewaduwa@gmail.com</span>
+            <span>+94-71-250-3429</span>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>education</h2>
+        <div class="education-item">
+            <div class="education-title">bsc (hons) in information technology specializing in software engineering (4th year)</div>
+            <div>sri lanka institute of information technology</div>
+            <div>2022 to present</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>personal projects</h2>
+        <ul>
+            <li>
+                <span class="project-title">geocities reborn - ai-powered retro website builder</span>
+                <div>developed full-stack mern application combining 90s geocities aesthetics with modern ai tools. integrated google gemini api for code assistance, implemented monaco editor for professional editing, and built file management system with live preview. features include neighborhood-based publishing with view tracking, jwt authentication, and community gallery.</div>
+                <div class="skills-list">
+                    <span class="skill-tag">mongodb</span>
+                    <span class="skill-tag">express.js</span>
+                    <span class="skill-tag">react 19</span>
+                    <span class="skill-tag">node.js</span>
+                    <span class="skill-tag">typescript</span>
+                    <span class="skill-tag">google gemini ai</span>
+                    <span class="skill-tag">monaco editor</span>
+                    <span class="skill-tag">jwt authentication</span>
+                    <span class="skill-tag">rest apis</span>
+                    <span class="skill-tag">railway & vercel</span>
+                </div>
+            </li>
+            <li>
+                <span class="project-title">food ordering & delivery system (microservices)</span>
+                <div>developed containerized microservices-based platform with distributed architecture, secure role-based access, and real-time communication.</div>
+                <div class="skills-list">
+                    <span class="skill-tag">spring boot</span>
+                    <span class="skill-tag">spring cloud</span>
+                    <span class="skill-tag">spring security</span>
+                    <span class="skill-tag">react</span>
+                    <span class="skill-tag">mysql</span>
+                    <span class="skill-tag">mongodb</span>
+                    <span class="skill-tag">eureka</span>
+                    <span class="skill-tag">jwt</span>
+                    <span class="skill-tag">docker</span>
+                    <span class="skill-tag">typescript</span>
+                    <span class="skill-tag">tailwindcss</span>
+                </div>
+            </li>
+            <li>
+                <span class="project-title">intelligent legal document processing system (mobile app)</span>
+                <div>developed legal tech platform with ai-driven document analysis using gemini ai. features include automated scanning, multilingual support, and analyzed explanations.</div>
+                <div class="skills-list">
+                    <span class="skill-tag">ai integration</span>
+                    <span class="skill-tag">react native</span>
+                    <span class="skill-tag">mongodb</span>
+                    <span class="skill-tag">express backend</span>
+                    <span class="skill-tag">role-based auth</span>
+                    <span class="skill-tag">rest api</span>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>technical skills</h2>
+        <div class="skills-list">
+            <div><span class="skill-tag">backend</span>: express.js, rest api, spring boot, python fastapi</div>
+            <div><span class="skill-tag">frontend</span>: react.js, react native</div>
+            <div><span class="skill-tag">databases</span>: mongodb, mysql</div>
+            <div><span class="skill-tag">ai tools</span>: github copilot, kiro</div>
+            <div><span class="skill-tag">deployment</span>: vercel, railway</div>
+        </div>
+    </div>
+</body>
+</html>
